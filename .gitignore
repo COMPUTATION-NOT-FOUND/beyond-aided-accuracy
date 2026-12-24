@@ -1,0 +1,34 @@
+# Android / Gradle
+.gradle/
+build/
+*/build/
+local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+.kotlin/
+.idea/
+*.iml
+
+# Python / Training
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+training/runs/
+*.pt
+*.pth
+
+# Local Datasets, Media, and Scratch
+data/
+runs/
+weights/
+*.zip
+*.mp4
+*.wav
+.DS_Store
+Thumbs.db
+

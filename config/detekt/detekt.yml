@@ -1,0 +1,21 @@
+# detekt configuration. Builds on the default rule set. Any issue fails the build.
+style:
+  MaxLineLength:
+    maxLineLength: 120
+  # Guard clauses of the form `x ?: return` are idiomatic Kotlin and read better than nesting.
+  ReturnCount:
+    max: 3
+    excludeGuardClauses: true
+  LoopWithTooManyJumpStatements:
+    maxJumpCount: 2
+  MagicNumber:
+    ignorePropertyDeclaration: true
+    ignoreCompanionObjectPropertyDeclaration: true
+
+naming:
+  FunctionNaming:
+    ignoreAnnotated: ['Composable']
+
+complexity:
+  LongParameterList:
+    ignoreAnnotated: ['Composable']

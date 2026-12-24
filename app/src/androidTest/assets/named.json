@@ -1,0 +1,11 @@
+{
+  "file": "synthetic.tflite",
+  "model_digest": "7147ca55b13153c9d154c8d3a224b365f931d448802306e04932efcaa9933104",
+  "classes": ["cup", "person"],
+  "temperature": 1.0,
+  "threshold": 0.6,
+  "high_threshold": 0.9,
+  "names": {
+    "cup": {"urdu": "کپ", "transliteration": "cup"}
+  }
+}

@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use Roshni, its code or its weights, please cite the paper below."
+title: "Roshni: an offline Urdu assistive vision app for Android"
+type: software
+version: "0.9.0"
+date-released: "2026-12-24"
+license: AGPL-3.0-only
+repository-code: "https://github.com/COMPUTATION-NOT-FOUND/roshni"
+keywords:
+  - accessibility
+  - assistive technology
+  - blind and low vision
+  - Urdu
+  - on-device machine learning
+  - Android
+authors:
+  - given-names: Muhammad Hamza
+    family-names: Arif
+    affiliation: "Institute of Business Administration (IBA), Karachi"
+  - given-names: Muhammad
+    family-names: Usman
+    affiliation: "Institute of Business Administration (IBA), Karachi"
+  - given-names: Sagar
+    family-names: Lekhraj
+    affiliation: "Institute of Business Administration (IBA), Karachi"
+preferred-citation:
+  type: conference-paper
+  title: "Beyond Aided Accuracy: Decoupling Independence and Perception in an Offline Urdu Assistive Vision Pilot"
+  year: 2026
+  authors:
+    - given-names: Muhammad Hamza
+      family-names: Arif
+    - given-names: Muhammad
+      family-names: Usman
+    - given-names: Sagar
+      family-names: Lekhraj

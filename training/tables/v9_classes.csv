@@ -1,0 +1,25 @@
+source,label,target
+backpack,backpack,backpack
+backpack,no backpack,skip
+bottle,bottle,bottle
+calculator,calculator,calculator
+chager,phone_charger,phone charger
+chager,socket,switch
+id,id,ID card
+id,card,ID card
+laptop,laptop,laptop
+laptop,book,book
+medicine,*,medicine
+notebook,notebook,book
+phone,phone,cell phone
+plate,plate,plate
+pot,pot,pot
+stationary,pencil,pen
+stationary,ball point,pen
+stationary,pointer,pen
+stationary,eraser,eraser
+stationary,sharpener,sharpener
+stationary,scale,ruler
+stationary,notebook,book
+stationary,book,book
+wallet,wallet,wallet

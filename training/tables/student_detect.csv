@@ -1,0 +1,11 @@
+label,coco,objects365,openimages,urdu,transliteration,size_m
+notebook,,,,کتاب یا کاپی,kitaab ya copy,0.25
+calculator,,,,کیلکولیٹر,calculator,0.15
+laptop,,,,لیپ ٹاپ,laptop,0.35
+phone,,,,موبائل فون,mobile phone,0.15
+backpack,,,,بستہ,basta,0.45
+water bottle,,,,پانی کی بوتل,paani ki botal,0.25
+stationery,,,,اسٹیشنری,stationery,0.15
+ID card,,,,شناختی کارڈ,shanakhti card,0.085
+person,,,,بندہ,banda,1.65
+other,,,,,,

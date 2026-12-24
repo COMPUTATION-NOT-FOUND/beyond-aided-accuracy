@@ -1,0 +1,26 @@
+source,label,target
+backpack,backpack,backpack
+backpack,no backpack,skip
+calculator,calculator,calculator
+id,id,ID card
+id,card,ID card
+laptop,laptop,laptop
+laptop,book,notebook
+stationary,pencil,stationery
+stationary,ball point,stationery
+stationary,eraser,stationery
+stationary,sharpener,stationery
+stationary,scale,stationery
+stationary,pointer,stationery
+stationary,notebook,notebook
+stationary,book,notebook
+bottle,bottle,water bottle
+notebook,notebook,notebook
+phone,phone,phone
+base,backpack,backpack
+base,laptop,laptop
+base,cell phone,phone
+base,bottle,water bottle
+base,book,notebook
+base,scissors,stationery
+base,person,person

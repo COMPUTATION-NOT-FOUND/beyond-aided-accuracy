@@ -1,0 +1,88 @@
+Roshni
+Copyright (C) 2026 Muhammad Hamza Arif, Muhammad Usman and Sagar Lekhraj
+
+This file says which licence covers which part of this repository, and holds
+the notices that the licences of bundled third party parts require.
+
+
+1. Source code
+--------------
+
+The source code in app/, core/, training/, scripts/ and config/, and the
+build files, are licensed under the GNU Affero General Public License,
+version 3 (AGPL-3.0). The full text is in LICENSE.
+
+This program is distributed in the hope that it will be useful, but WITHOUT
+ANY WARRANTY, without even the implied warranty of MERCHANTABILITY or FITNESS
+FOR A PARTICULAR PURPOSE. See the GNU Affero General Public License for more
+details.
+
+Additional permission under GNU AGPL version 3 section 7
+
+If you modify this Program, or any covered work, by linking or combining it
+with Google ML Kit Text Recognition, Google Play services or the Google ODML
+image library (or a modified version of those libraries), containing parts
+covered by the terms of the ML Kit Terms of Service or the Android Software
+Development Kit License Agreement, the licensors of this Program grant you
+additional permission to convey the resulting work. This permission covers
+only the Roshni authors' own code. It does not change the terms of any third
+party part.
+
+
+2. Documentation, study forms and logo
+--------------------------------------
+
+The Markdown documentation, docs/logo/ and the blank study forms in
+study/forms/ are licensed under Creative Commons Attribution 4.0
+International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+Credit: Roshni, Arif, Usman and Lekhraj, 2026.
+
+
+3. Model weights and data files in app/src/main/assets/
+-------------------------------------------------------
+
+The weights are for research use. Each file keeps the licence of what it was
+made from. THIRD_PARTY_LICENSES.md lists them and DATASETS.md lists the data
+behind them. In short:
+
+  objects.tflite      AGPL-3.0, as Ultralytics licenses weights trained from
+                      its checkpoints. Trained partly on Objects365, which
+                      allows non commercial research use only.
+  everyday.tflite     BSD-3-Clause backbone (torchvision), fine tuned on
+                      Dollar Street images by Gapminder (CC BY 4.0) with
+                      annotations by Humans in the Loop (CC0 1.0).
+  ocr_det.onnx,
+  ocr_rec.onnx,
+  ocr_hand.onnx       Apache-2.0, PaddleOCR. See the notice below.
+  notes.tflite        BSD-3-Clause backbone (torchvision), fine tuned on the
+                      Pakistani Currency Notes Image dataset by Muhammad
+                      Ammar Abid (CC0).
+  words.txt           CC BY-SA 4.0. See the notice below.
+
+
+4. Required third party notices
+-------------------------------
+
+PaddleOCR models (ocr_det.onnx, ocr_rec.onnx, ocr_hand.onnx)
+  Copyright (c) PaddlePaddle Authors. All Rights Reserved.
+  Licensed under the Apache License, Version 2.0. You may obtain a copy of
+  the License at http://www.apache.org/licenses/LICENSE-2.0
+  Source: https://github.com/PaddlePaddle/PaddleOCR
+  Taken from the official ONNX releases on huggingface.co/PaddlePaddle.
+  Changes: the last layer of each recogniser was trimmed to ASCII classes.
+
+Google LiteRT (com.google.ai.edge.litert)
+  Licensed under the Apache License, Version 2.0.
+  Source: https://github.com/google-ai-edge/LiteRT
+
+words.txt
+  Derived from FrequencyWords by Hermit Dave, English 2018 list built from
+  OpenSubtitles, https://github.com/hermitdave/FrequencyWords
+  Licensed under Creative Commons Attribution-ShareAlike 4.0 International,
+  https://creativecommons.org/licenses/by-sa/4.0/
+  Changes: trimmed to about 30,000 ASCII words and merged with 134 packaging
+  words written by the Roshni team. The changed file is also CC BY-SA 4.0.
+
+Ultralytics YOLO (objects.tflite)
+  Trained from yolo26n.pt by Ultralytics, https://github.com/ultralytics/ultralytics
+  Licensed under the GNU Affero General Public License, version 3.

@@ -1,0 +1,11 @@
+# Dollar Street object classes held back as unknowns for the everyday model, D-047.
+# Real objects a user may point at, chosen because Roshni need not name them, so the
+# reject threshold is set on genuine objects outside the vocabulary.
+wheel_barrow
+dishwasher
+instrument
+music_equipment
+pet_food
+tools
+grains
+diaper

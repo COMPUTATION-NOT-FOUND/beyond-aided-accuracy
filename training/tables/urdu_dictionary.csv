@@ -1,0 +1,188 @@
+id,urdu,transliteration
+apple,سیب,saib
+bag,بیگ,bag
+banana,کیلا,kela
+basket,ٹوکری,tokri
+bed,بستر,bistar
+bed_sheet,چادر,chaadar
+bicycle,سائیکل,cycle
+blanket,کمبل,kambal
+book,کتاب,kitaab
+books,کتابیں,kitaabein
+bottle,بوتل,botal
+bowl,پیالہ,piyala
+box,ڈبہ,dabba
+bread,ڈبل روٹی,double roti
+broom,جھاڑو,jhaaru
+brush,برش,brush
+bucket,بالٹی,baalti
+bulb,بلب,bulb
+calculator,کیلکولیٹر,calculator
+candle,موم بتی,mom batti
+cap,ٹوپی,topi
+car,گاڑی,gaari
+carpet,قالین,qaaleen
+cat,بلی,billi
+ceiling_fan,پنکھا,pankha
+chair,کرسی,kursi
+charger,چارجر,charger
+chicken,مرغی,murghi
+clock,گھڑی,ghari
+clothes,کپڑے,kapray
+comb,کنگھی,kanghi
+computer,کمپیوٹر,computer
+cooking_pot,دیگچی,degchi
+cooking_utensils,کھانے کے برتن,khaanay ke bartan
+cow,گائے,gaaye
+cup,کپ,cup
+cupboard,الماری,almaari
+curtain,پردہ,parda
+curtains,پردے,parday
+dish_rack,برتنوں کا ریک,bartanon ka rack
+dishes,برتن,bartan
+dog,کتا,kutta
+door,دروازہ,darwaaza
+dustbin,کوڑے دان,koray daan
+egg,انڈا,anda
+eggs,انڈے,anday
+eyeglasses,عینک,ainak
+fan,پنکھا,pankha
+flashlight,ٹارچ,torch
+flowers,پھول,phool
+fork,کانٹا,kaanta
+fridge,فریج,fridge
+fruit,پھل,phal
+fruits,پھل,phal
+frying_pan,فرائی پین,fry pan
+gate,گیٹ,gate
+glass,گلاس,glass
+glasses,عینک,ainak
+goat,بکری,bakri
+guitar,گٹار,guitar
+hair_brush,برش,brush
+hat,ٹوپی,topi
+jewelry,زیور,zewar
+jug,جگ,jug
+kettle,کیتلی,ketli
+key,چابی,chaabi
+keys,چابیاں,chaabiyan
+knife,چھری,chhuri
+lamp,لیمپ,lamp
+laptop,لیپ ٹاپ,laptop
+lighter,لائٹر,lighter
+lock,تالا,taala
+matches,ماچس,maachis
+mattress,گدا,gadda
+medication,دوائی,dawaai
+medicine,دوائی,dawaai
+milk,دودھ,doodh
+mirror,آئینہ,aaina
+mobile_phone,موبائل فون,mobile phone
+motorcycle,موٹر سائیکل,motor cycle
+necklace,ہار,haar
+newspaper,اخبار,akhbaar
+notebook,کاپی,copy
+oil,تیل,tel
+onion,پیاز,pyaaz
+orange,مالٹا,maalta
+oven,اوون,oven
+paper,کاغذ,kaaghaz
+pen,قلم,qalam
+pencil,پنسل,pencil
+person,شخص,shakhs
+phone,فون,phone
+pillow,تکیہ,takiya
+plant,پودا,pauda
+plate,پلیٹ,plate
+potato,آلو,aaloo
+radio,ریڈیو,radio
+refrigerator,فریج,fridge
+remote_control,ریموٹ,remote
+rice,چاول,chaawal
+ring,انگوٹھی,angoothi
+rug,قالین,qaaleen
+salt,نمک,namak
+scissors,قینچی,qainchi
+shampoo,شیمپو,shampoo
+shirt,قمیض,qameez
+shoe,جوتا,joota
+shoes,جوتے,jootay
+sink,سنک,sink
+soap,صابن,saabun
+sofa,صوفہ,sofa
+spices,مصالحے,masaalay
+spoon,چمچ,chamach
+stairs,سیڑھیاں,seerhiyaan
+stove,چولہا,choolha
+sugar,چینی,cheeni
+switch,سوئچ,switch
+table,میز,mez
+tap,نلکا,nalka
+tea,چائے,chaaye
+television,ٹی وی,tv
+toilet,بیت الخلا,bait ul khala
+toilet_paper,ٹوائلٹ پیپر,toilet paper
+tomato,ٹماٹر,tamaatar
+tooth_brush,ٹوتھ برش,tooth brush
+toothbrush,ٹوتھ برش,tooth brush
+toothpaste,ٹوتھ پیسٹ,tooth paste
+towel,تولیہ,tauliya
+toy,کھلونا,khilona
+toys,کھلونے,khilonay
+tree,درخت,darakht
+tv,ٹی وی,tv
+umbrella,چھتری,chhatri
+vegetables,سبزیاں,sabziyaan
+walking_stick,چھڑی,chhari
+wall_clock,دیوار کی گھڑی,deewaar ki ghari
+wallet,بٹوا,batwa
+wardrobe,الماری,almaari
+washing_machine,واشنگ مشین,washing machine
+watch,گھڑی,ghari
+water,پانی,paani
+water_tap,نلکا,nalka
+wheelchair,وہیل چیئر,wheel chair
+window,کھڑکی,khirki
+armchair,آرام کرسی,aaraam kursi
+bathroom_door,غسل خانے کا دروازہ,ghusal khaanay ka darwaaza
+bike,سائیکل,cycle
+car_key,گاڑی کی چابی,gaari ki chaabi
+cleaning_equipment,صفائی کا سامان,safaai ka saamaan
+cutlery,چھری کانٹے,chhuri kaantay
+diaper,ڈائپر,diaper
+dish_brush,برتن دھونے کا برش,bartan dhonay ka brush
+dish_washing_soap,برتن دھونے کا صابن,bartan dhonay ka saabun
+dishwasher,ڈش واشر,dish washer
+earings,بالیاں,baaliyaan
+freezers,فریزر,freezer
+front_door,صدر دروازہ,sadar darwaaza
+frontdoor_keys,گھر کی چابیاں,ghar ki chaabiyaan
+grains,اناج,anaaj
+guest_beds,مہمانوں کا بستر,mehmaanon ka bistar
+hand,ہاتھ,haath
+instrument,ساز,saaz
+jacket,جیکٹ,jacket
+kids_bed,بچوں کا بستر,bachon ka bistar
+kitchen_sink,باورچی خانے کا سنک,bawarchi khaanay ka sink
+light_sources,بتی,batti
+lock_on_front_door,دروازے کا تالا,darwaazay ka taala
+make_up,میک اپ,make up
+meat,گوشت,gosht
+mosquito_protections,مچھر دانی,machhar daani
+music_equipment,موسیقی کا سامان,mauseeqi ka saamaan
+pet,پالتو جانور,paaltu jaanwar
+pet_food,جانوروں کی خوراک,jaanwaron ki khuraak
+plates_of_food,کھانے کی پلیٹ,khaanay ki plate
+power_outlet,بجلی کا ساکٹ,bijli ka socket
+power_switch,بجلی کا سوئچ,bijli ka switch
+tools,اوزار,auzaar
+trash,کچرا,kachra
+vegetable,سبزی,sabzi
+washing_detergent,کپڑے دھونے کا پاؤڈر,kapray dhonay ka powder
+water_outlet,نلکا,nalka
+wheel_barrow,ہتھ ریڑھی,hath rerhi
+wrist_watch,کلائی کی گھڑی,kalaai ki ghari
+plate_or_bowl,پلیٹ یا پیالہ,plate ya piyala
+switch_board,سوئچ بورڈ,switch board
+book_or_paper,کتاب یا کاغذ,kitaab ya kaaghaz
+fruit_or_vegetable,پھل یا سبزی,phal ya sabzi

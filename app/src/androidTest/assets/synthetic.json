@@ -1,0 +1,21 @@
+{
+  "weights_digest": "4372cc8dc8638e0b",
+  "model_digest": "7147ca55b13153c9d154c8d3a224b365f931d448802306e04932efcaa9933104",
+  "classes": [
+    "pkr_500",
+    "pkr_5000"
+  ],
+  "input": [
+    1,
+    3,
+    224,
+    224
+  ],
+  "quantisation": "none, float32",
+  "max_abs_difference_vs_torch": 7.063150405883789e-06,
+  "bytes": 6191608,
+  "temperature": 0.5000000000028167,
+  "threshold": 0.76,
+  "known_accuracy": 0.8,
+  "unknown_rejected": 1.0
+}

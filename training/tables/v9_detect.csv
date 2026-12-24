@@ -1,0 +1,109 @@
+label,coco,objects365,openimages,urdu,transliteration,size_m
+person,person,Person,Person|Man|Woman|Boy|Girl,,,
+bicycle,bicycle,Bicycle,Bicycle,,,
+car,car,Car|SUV|Sports Car,Car,,,
+motorcycle,motorcycle,Motorcycle,Motorcycle,,,
+airplane,airplane,Airplane,,,,
+bus,bus,Bus,Bus,,,
+train,train,Train,,,,
+truck,truck,Truck|Pickup Truck|Heavy Truck|Fire Truck,Truck,,,
+boat,boat,Boat|Sailboat|Ship,,,,
+traffic light,traffic light,Traffic Light,,,,
+fire hydrant,fire hydrant,Fire Hydrant,,,,
+stop sign,stop sign,Stop Sign,,,,
+parking meter,parking meter,Parking meter,,,,
+bench,bench,Bench,Bench,,,
+bird,bird,Wild Bird|Pigeon|Duck|Goose|Parrot|Swan|Penguin,,,,
+cat,cat,Cat,Cat,,,
+dog,dog,Dog,Dog,,,
+horse,horse,Horse,,,,
+sheep,sheep,Sheep,,,,
+cow,cow,Cow,,,,
+elephant,elephant,Elephant,,,,
+backpack,backpack,Backpack,Backpack,,,
+umbrella,umbrella,Umbrella,Umbrella,,,
+handbag,handbag,Handbag/Satchel,Handbag,,,
+tie,tie,Tie|Bow Tie,,,,
+suitcase,suitcase,Luggage,Suitcase,,,
+sports ball,sports ball,Soccer|Basketball|Volleyball|Baseball|Other Balls|Tennis|American Football|Golf Ball,,,,
+kite,kite,Kite,,,,
+baseball bat,baseball bat,Baseball Bat,,,,
+skateboard,skateboard,Skateboard,,,,
+tennis racket,tennis racket,Tennis Racket,,,,
+bottle,bottle,Bottle,Bottle,,,
+wine glass,wine glass,Wine Glass,,,,
+cup,cup,Cup,Mug|Coffee cup,,,
+fork,fork,Fork,Fork,,,
+knife,knife,Knife,Knife|Kitchen knife,,,
+spoon,spoon,Spoon,Spoon,,,
+bowl,bowl,Bowl/Basin,Bowl,,,
+banana,banana,Banana,,,,
+apple,apple,Apple,,,,
+sandwich,sandwich,Sandwich|Hamburger,,,,
+orange,orange,Orange/Tangerine,,,,
+carrot,carrot,Carrot,,,,
+pizza,pizza,Pizza,,,,
+cake,cake,Cake,,,,
+chair,chair,Chair|Stool,Chair,,,
+couch,couch,Couch,Couch|Sofa bed,,,
+potted plant,potted plant,Potted Plant,Houseplant,,,
+bed,bed,Bed,Bed,,,
+dining table,dining table,Dining Table|Desk|Coffee Table|Side Table,Table|Kitchen & dining room table,,,
+toilet,toilet,Toilet,Toilet,,,
+tv,tv,Monitor/TV,Television,,,
+laptop,laptop,Laptop,Laptop,,,
+mouse,mouse,Mouse,Computer mouse,,,
+remote,remote,Remote,,,,
+keyboard,keyboard,Keyboard,Computer keyboard,,,
+cell phone,cell phone,Cell Phone,Mobile phone,,,
+microwave,microwave,Microwave,Microwave oven,,,
+oven,oven,Oven,Oven,,,
+toaster,toaster,Toaster,,,,
+sink,sink,Sink,Sink,,,
+refrigerator,refrigerator,Refrigerator,Refrigerator,,,
+book,book,Book,Book,,,
+clock,clock,Clock,Clock|Wall clock|Alarm clock,,,
+vase,vase,Vase,Vase,,,
+scissors,scissors,Scissors,,,,
+teddy bear,teddy bear,Stuffed Toy,,,,
+hair drier,hair drier,Hair Dryer,,,,
+toothbrush,toothbrush,Toothbrush,,,,
+door,,,Door,دروازہ,darwaza,2.0
+stairs,,,Stairs,سیڑھیاں,seerhiyan,3.0
+window,,,Window,کھڑکی,khirki,1.2
+fan,,Fan,Ceiling fan,پنکھا,pankha,1.2
+tap,,Faucet,Tap,ٹونٹی,tonti,0.2
+gas stove,,Gas stove,Gas stove,چولہا,chulha,0.6
+mirror,,Mirror,Mirror,شیشہ,sheesha,0.6
+switch,,Power outlet,Light switch,سوئچ,switch,0.12
+trash bin,,Trash bin Can,Waste container,کوڑے دان,koore daan,0.6
+bucket,,Barrel/bucket,,بالٹی,baalti,0.35
+rickshaw,,Rickshaw,,رکشہ,rickshaw,2.6
+shoe,,Sneakers|Other Shoes|Leather Shoes|Boots|High Heels|Sandals,,جوتا,joota,0.28
+slippers,,Slippers,,چپل,chappal,0.26
+glasses,,Glasses,,عینک,ainak,0.14
+lamp,,Lamp,,لیمپ,lamp,0.5
+street light,,Street Lights,,کھمبے کی بتی,khambe ki batti,6.0
+traffic cone,,Traffic cone,,ٹریفک کون,traffic cone,0.7
+wheelchair,,Wheelchair,,وہیل چیئر,wheelchair,1.0
+air conditioner,,Air Conditioner,,اے سی,AC,0.9
+washing machine,,Washing Machine/Drying Machine,,واشنگ مشین,washing machine,0.85
+kettle,,Kettle,,کیتلی,ketli,0.25
+broom,,Broom,,جھاڑو,jharoo,1.0
+key,,Key,,چابی,chaabi,0.07
+wallet,,Wallet/Purse,,بٹوا,batwa,0.11
+shelf,,Cabinet/shelf,Shelf,الماری,almaari,1.8
+pillow,,Pillow,Pillow,تکیہ,takiya,0.6
+towel,,Towel,Towel,تولیہ,tauliya,0.7
+ladder,,Ladder,,سیڑھی,seerhi,2.0
+helmet,,Helmet,,ہیلمٹ,helmet,0.3
+calculator,,,,کیلکولیٹر,calculator,0.15
+ID card,,,,شناختی کارڈ,shanakhti card,0.085
+pen,,,,قلم یا پنسل,qalam ya pencil,0.14
+eraser,,,,ربڑ,rabar,0.05
+sharpener,,,,شاپنر,sharpener,0.03
+ruler,,,,فٹا,futta,0.3
+plate,,,,پلیٹ,plate,0.25
+phone charger,,,,موبائل چارجر,mobile charger,0.08
+medicine,,,,دوائی,dawai,0.1
+pot,,,,پتیلا,patila,0.25

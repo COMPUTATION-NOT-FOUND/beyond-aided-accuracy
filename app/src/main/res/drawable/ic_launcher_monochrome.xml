@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Themed icon. One colour, so the pupil is left as a hole in the iris ring. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.8"
+        android:scaleY="0.8">
+        <path
+            android:pathData="M39.6,37.4 Q54,27.5 68.4,37.4 M45,43.5 Q54,36.5 63,43.5"
+            android:strokeWidth="2.6"
+            android:strokeColor="#FF000000"
+            android:strokeLineCap="round" />
+        <path
+            android:fillColor="#FF000000"
+            android:fillType="evenOdd"
+            android:pathData="M39.4,51.4 Q30,55.9 25,63.4 Q30,71.2 39.4,75.7 Q33.6,69.4 34.6,63.4 Q34.5,57.2 39.4,51.4 Z M68.6,51.4 Q78,55.9 83,63.4 Q78,71.2 68.6,75.7 Q74.4,69.4 73.4,63.4 Q73.5,57.2 68.6,51.4 Z M39.8,63.4 a14.2,14.2 0 1,0 28.4,0 a14.2,14.2 0 1,0 -28.4,0 z M46.5,63.4 a7.5,7.5 0 1,0 15,0 a7.5,7.5 0 1,0 -15,0 z" />
+    </group>
+</vector>

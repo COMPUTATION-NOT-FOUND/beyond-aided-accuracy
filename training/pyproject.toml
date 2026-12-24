@@ -1,0 +1,101 @@
+[project]
+name = "roshni-train"
+version = "0.1.0"
+description = "Training pipeline for Roshni on device recognisers. Dataset manifest, augmentation, training, calibration, export."
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "numpy>=2.5.3",
+    "pillow>=12.3.0",
+]
+
+[project.scripts]
+roshni-train = "roshni_train.cli:main"
+
+[dependency-groups]
+dev = [
+  "pytest>=8",
+  "ruff>=0.6",
+  "mypy>=1.11",
+]
+# GPU training on Windows. CUDA 13.0 wheels, chosen for an RTX 5060 Ti on driver 610 on
+# 2026-09-20. torch 2.13 because litert-torch, the LiteRT converter, pins torch below 2.14.
+# Install with `uv sync --group train`. Several gigabytes.
+train = [
+  "torch==2.13.0",
+  "torchvision==0.28.0",
+  # Video frame sampling for collection, D-036. Apache-2.0, bundles FFmpeg LGPLv2.1, D-037.
+  "opencv-python-headless>=5.0.0.93",
+  # Public dataset downloads with the lead's own token, Apache-2.0, LOOKUP KAGGLE-CLI.
+  "kaggle>=2.2.4",
+]
+# Around me detector, YOLO11n retrained on COCO, Objects365 and Open Images, 2026-10-25.
+# Ultralytics is AGPL, fine for a research tool, the lead's call. ijson streams the
+# Objects365 label file, which does not fit in memory. Install with
+# `uv sync --group train --group detect`.
+detect = [
+  "ultralytics>=8.3",
+  "ijson>=3.3",
+]
+# PP-OCRv6 reference pipeline and the OCR comparison, 2026-10-26. onnxruntime is MIT.
+# onnx, Apache-2.0, trims the recogniser's last layer, D-069.
+# Install with `uv sync --group train --group detect --group ocr`.
+ocr = [
+  "onnxruntime>=1.22",
+  "onnx>=1.17",
+]
+# LiteRT export. litert-torch, formerly ai-edge-torch, is Linux only, so this group
+# installs under WSL with `uv sync --group train --group export`.
+export = [
+  "litert-torch>=0.9.4 ; sys_platform == 'linux'",
+]
+
+[tool.uv]
+default-groups = ["dev"]
+
+[[tool.uv.index]]
+name = "pytorch-cu130"
+url = "https://download.pytorch.org/whl/cu130"
+explicit = true
+
+# Linux, which means WSL here, only runs export. CPU torch is enough and a tenth of the size.
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = [
+  { index = "pytorch-cu130", marker = "sys_platform == 'win32'" },
+  { index = "pytorch-cpu", marker = "sys_platform == 'linux'" },
+]
+torchvision = [
+  { index = "pytorch-cu130", marker = "sys_platform == 'win32'" },
+  { index = "pytorch-cpu", marker = "sys_platform == 'linux'" },
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/roshni_train"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "N", "UP", "B", "SIM", "ANN", "RUF"]
+
+[tool.mypy]
+strict = true
+python_version = "3.12"
+files = ["src", "tests"]
+
+[[tool.mypy.overrides]]
+module = ["torch.*", "torchvision.*", "litert_torch.*", "ai_edge_torch.*", "ai_edge_litert.*", "ultralytics.*", "ijson.*", "yaml.*", "onnxruntime.*", "onnx.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: trains a model, seconds not milliseconds, skipped by pre-commit and run by CI"]

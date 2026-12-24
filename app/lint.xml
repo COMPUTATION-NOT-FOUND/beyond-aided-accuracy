@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<lint>
+    <!--
+      ObsoleteSdkInt says mipmap-anydpi-v26 should be mipmap-anydpi because minSdk is 26.
+      Tested 2026-09-20 with AGP 9.4.1. A folder named mipmap-anydpi is silently skipped by
+      the resource merger and the icon is not found. The v26 name is the one that works.
+    -->
+    <issue id="ObsoleteSdkInt">
+        <ignore path="src/main/res/mipmap-anydpi-v26" />
+    </issue>
+    <!--
+      These checks compare our pinned versions with the newest release. They turn the
+      build red on the day a new version ships, with no change in this repository, so
+      the same commit passes one day and fails the next. Upgrades are deliberate, D-042.
+    -->
+    <issue id="AndroidGradlePluginVersion" severity="ignore" />
+    <issue id="GradleDependency" severity="ignore" />
+    <issue id="NewerVersionAvailable" severity="ignore" />
+</lint>

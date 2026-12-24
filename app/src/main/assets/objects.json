@@ -1,0 +1,671 @@
+{
+  "file": "objects.tflite",
+  "model_digest": "359081209dcdfb29f1aac04046bb69926e420ea2154b7b398ad75f1d1a68cfed",
+  "model": "YOLO26n v9_home, 108 classes, pad input (D-098, D-101)",
+  "format": "yolo",
+  "accelerator": "cpu",
+  "input_size": 320,
+  "input": "pad",
+  "outputs": [
+    "one row per candidate, left top right bottom fractions, score, class"
+  ],
+  "min_score": 0.4,
+  "high_score": 0.6,
+  "score_note": "Provisional cuts, not calibrated on our photos.",
+  "labels": [
+    "person",
+    "bicycle",
+    "car",
+    "motorcycle",
+    "airplane",
+    "bus",
+    "train",
+    "truck",
+    "boat",
+    "traffic light",
+    "fire hydrant",
+    "stop sign",
+    "parking meter",
+    "bench",
+    "bird",
+    "cat",
+    "dog",
+    "horse",
+    "sheep",
+    "cow",
+    "elephant",
+    "backpack",
+    "umbrella",
+    "handbag",
+    "tie",
+    "suitcase",
+    "sports ball",
+    "kite",
+    "baseball bat",
+    "skateboard",
+    "tennis racket",
+    "bottle",
+    "wine glass",
+    "cup",
+    "fork",
+    "knife",
+    "spoon",
+    "bowl",
+    "banana",
+    "apple",
+    "sandwich",
+    "orange",
+    "carrot",
+    "pizza",
+    "cake",
+    "chair",
+    "couch",
+    "potted plant",
+    "bed",
+    "dining table",
+    "toilet",
+    "tv",
+    "laptop",
+    "mouse",
+    "remote",
+    "keyboard",
+    "cell phone",
+    "microwave",
+    "oven",
+    "toaster",
+    "sink",
+    "refrigerator",
+    "book",
+    "clock",
+    "vase",
+    "scissors",
+    "teddy bear",
+    "hair drier",
+    "toothbrush",
+    "door",
+    "stairs",
+    "window",
+    "fan",
+    "tap",
+    "gas stove",
+    "mirror",
+    "switch",
+    "trash bin",
+    "bucket",
+    "rickshaw",
+    "shoe",
+    "slippers",
+    "glasses",
+    "lamp",
+    "street light",
+    "traffic cone",
+    "wheelchair",
+    "air conditioner",
+    "washing machine",
+    "kettle",
+    "broom",
+    "key",
+    "wallet",
+    "shelf",
+    "pillow",
+    "towel",
+    "ladder",
+    "helmet",
+    "calculator",
+    "ID card",
+    "pen",
+    "eraser",
+    "sharpener",
+    "ruler",
+    "plate",
+    "phone charger",
+    "medicine",
+    "pot"
+  ],
+  "names": {
+    "person": {
+      "urdu": "بندہ",
+      "transliteration": "banda"
+    },
+    "bicycle": {
+      "urdu": "سائیکل",
+      "transliteration": "saikal"
+    },
+    "car": {
+      "urdu": "گاڑی",
+      "transliteration": "gaari"
+    },
+    "motorcycle": {
+      "urdu": "موٹر سائیکل",
+      "transliteration": "motor saikal"
+    },
+    "airplane": {
+      "urdu": "ہوائی جہاز",
+      "transliteration": "hawai jahaz"
+    },
+    "bus": {
+      "urdu": "بس",
+      "transliteration": "bus"
+    },
+    "train": {
+      "urdu": "ٹرین",
+      "transliteration": "train"
+    },
+    "truck": {
+      "urdu": "ٹرک",
+      "transliteration": "truck"
+    },
+    "boat": {
+      "urdu": "کشتی",
+      "transliteration": "kashti"
+    },
+    "traffic light": {
+      "urdu": "ٹریفک لائٹ",
+      "transliteration": "traffic light"
+    },
+    "fire hydrant": {
+      "urdu": "فائر ہائیڈرنٹ",
+      "transliteration": "fire hydrant"
+    },
+    "stop sign": {
+      "urdu": "سٹاپ کا نشان",
+      "transliteration": "stop ka nishaan"
+    },
+    "parking meter": {
+      "urdu": "پارکنگ میٹر",
+      "transliteration": "parking meter"
+    },
+    "bench": {
+      "urdu": "بینچ",
+      "transliteration": "bench"
+    },
+    "bird": {
+      "urdu": "پرندہ",
+      "transliteration": "parinda"
+    },
+    "cat": {
+      "urdu": "بلی",
+      "transliteration": "billi"
+    },
+    "dog": {
+      "urdu": "کتا",
+      "transliteration": "kutta"
+    },
+    "horse": {
+      "urdu": "گھوڑا",
+      "transliteration": "ghora"
+    },
+    "sheep": {
+      "urdu": "بھیڑ",
+      "transliteration": "bher"
+    },
+    "cow": {
+      "urdu": "گائے",
+      "transliteration": "gaaye"
+    },
+    "elephant": {
+      "urdu": "ہاتھی",
+      "transliteration": "haathi"
+    },
+    "backpack": {
+      "urdu": "بیگ",
+      "transliteration": "bag"
+    },
+    "umbrella": {
+      "urdu": "چھتری",
+      "transliteration": "chhatri"
+    },
+    "handbag": {
+      "urdu": "ہینڈ بیگ",
+      "transliteration": "handbag"
+    },
+    "tie": {
+      "urdu": "ٹائی",
+      "transliteration": "tie"
+    },
+    "suitcase": {
+      "urdu": "سوٹ کیس",
+      "transliteration": "suitcase"
+    },
+    "sports ball": {
+      "urdu": "گیند",
+      "transliteration": "gend"
+    },
+    "kite": {
+      "urdu": "پتنگ",
+      "transliteration": "patang"
+    },
+    "baseball bat": {
+      "urdu": "بلا",
+      "transliteration": "balla"
+    },
+    "skateboard": {
+      "urdu": "سکیٹ بورڈ",
+      "transliteration": "skateboard"
+    },
+    "tennis racket": {
+      "urdu": "ریکٹ",
+      "transliteration": "racket"
+    },
+    "bottle": {
+      "urdu": "بوتل",
+      "transliteration": "botal"
+    },
+    "wine glass": {
+      "urdu": "گلاس",
+      "transliteration": "glass"
+    },
+    "cup": {
+      "urdu": "کپ",
+      "transliteration": "cup"
+    },
+    "fork": {
+      "urdu": "کانٹا",
+      "transliteration": "kaanta"
+    },
+    "knife": {
+      "urdu": "چھری",
+      "transliteration": "chhuri"
+    },
+    "spoon": {
+      "urdu": "چمچ",
+      "transliteration": "chamach"
+    },
+    "bowl": {
+      "urdu": "پیالہ",
+      "transliteration": "pyaala"
+    },
+    "banana": {
+      "urdu": "کیلا",
+      "transliteration": "kela"
+    },
+    "apple": {
+      "urdu": "سیب",
+      "transliteration": "saib"
+    },
+    "sandwich": {
+      "urdu": "سینڈوچ",
+      "transliteration": "sandwich"
+    },
+    "orange": {
+      "urdu": "مالٹا",
+      "transliteration": "maalta"
+    },
+    "carrot": {
+      "urdu": "گاجر",
+      "transliteration": "gaajar"
+    },
+    "pizza": {
+      "urdu": "پیزا",
+      "transliteration": "pizza"
+    },
+    "cake": {
+      "urdu": "کیک",
+      "transliteration": "cake"
+    },
+    "chair": {
+      "urdu": "کرسی",
+      "transliteration": "kursi"
+    },
+    "couch": {
+      "urdu": "صوفہ",
+      "transliteration": "sofa"
+    },
+    "potted plant": {
+      "urdu": "پودا",
+      "transliteration": "pauda"
+    },
+    "bed": {
+      "urdu": "بستر",
+      "transliteration": "bistar"
+    },
+    "dining table": {
+      "urdu": "میز",
+      "transliteration": "mez"
+    },
+    "toilet": {
+      "urdu": "ٹوائلٹ",
+      "transliteration": "toilet"
+    },
+    "tv": {
+      "urdu": "ٹی وی",
+      "transliteration": "tee vee"
+    },
+    "laptop": {
+      "urdu": "لیپ ٹاپ",
+      "transliteration": "laptop"
+    },
+    "mouse": {
+      "urdu": "ماؤس",
+      "transliteration": "mouse"
+    },
+    "remote": {
+      "urdu": "ریموٹ",
+      "transliteration": "remote"
+    },
+    "keyboard": {
+      "urdu": "کی بورڈ",
+      "transliteration": "keyboard"
+    },
+    "cell phone": {
+      "urdu": "موبائل فون",
+      "transliteration": "mobile phone"
+    },
+    "microwave": {
+      "urdu": "مائیکروویو",
+      "transliteration": "microwave"
+    },
+    "oven": {
+      "urdu": "اوون",
+      "transliteration": "oven"
+    },
+    "toaster": {
+      "urdu": "ٹوسٹر",
+      "transliteration": "toaster"
+    },
+    "sink": {
+      "urdu": "سنک",
+      "transliteration": "sink"
+    },
+    "refrigerator": {
+      "urdu": "فریج",
+      "transliteration": "fridge"
+    },
+    "book": {
+      "urdu": "کتاب",
+      "transliteration": "kitaab"
+    },
+    "clock": {
+      "urdu": "گھڑی",
+      "transliteration": "ghari"
+    },
+    "vase": {
+      "urdu": "گلدان",
+      "transliteration": "guldaan"
+    },
+    "scissors": {
+      "urdu": "قینچی",
+      "transliteration": "qainchi"
+    },
+    "teddy bear": {
+      "urdu": "کھلونا",
+      "transliteration": "khilona"
+    },
+    "hair drier": {
+      "urdu": "ہیئر ڈرائر",
+      "transliteration": "hair dryer"
+    },
+    "toothbrush": {
+      "urdu": "ٹوتھ برش",
+      "transliteration": "toothbrush"
+    },
+    "door": {
+      "urdu": "دروازہ",
+      "transliteration": "darwaza"
+    },
+    "stairs": {
+      "urdu": "سیڑھیاں",
+      "transliteration": "seerhiyan"
+    },
+    "window": {
+      "urdu": "کھڑکی",
+      "transliteration": "khirki"
+    },
+    "fan": {
+      "urdu": "پنکھا",
+      "transliteration": "pankha"
+    },
+    "tap": {
+      "urdu": "ٹونٹی",
+      "transliteration": "tonti"
+    },
+    "gas stove": {
+      "urdu": "چولہا",
+      "transliteration": "chulha"
+    },
+    "mirror": {
+      "urdu": "شیشہ",
+      "transliteration": "sheesha"
+    },
+    "switch": {
+      "urdu": "سوئچ",
+      "transliteration": "switch"
+    },
+    "trash bin": {
+      "urdu": "کوڑے دان",
+      "transliteration": "koore daan"
+    },
+    "bucket": {
+      "urdu": "بالٹی",
+      "transliteration": "baalti"
+    },
+    "rickshaw": {
+      "urdu": "رکشہ",
+      "transliteration": "rickshaw"
+    },
+    "shoe": {
+      "urdu": "جوتا",
+      "transliteration": "joota"
+    },
+    "slippers": {
+      "urdu": "چپل",
+      "transliteration": "chappal"
+    },
+    "glasses": {
+      "urdu": "عینک",
+      "transliteration": "ainak"
+    },
+    "lamp": {
+      "urdu": "لیمپ",
+      "transliteration": "lamp"
+    },
+    "street light": {
+      "urdu": "کھمبے کی بتی",
+      "transliteration": "khambe ki batti"
+    },
+    "traffic cone": {
+      "urdu": "ٹریفک کون",
+      "transliteration": "traffic cone"
+    },
+    "wheelchair": {
+      "urdu": "وہیل چیئر",
+      "transliteration": "wheelchair"
+    },
+    "air conditioner": {
+      "urdu": "اے سی",
+      "transliteration": "AC"
+    },
+    "washing machine": {
+      "urdu": "واشنگ مشین",
+      "transliteration": "washing machine"
+    },
+    "kettle": {
+      "urdu": "کیتلی",
+      "transliteration": "ketli"
+    },
+    "broom": {
+      "urdu": "جھاڑو",
+      "transliteration": "jharoo"
+    },
+    "key": {
+      "urdu": "چابی",
+      "transliteration": "chaabi"
+    },
+    "wallet": {
+      "urdu": "بٹوا",
+      "transliteration": "batwa"
+    },
+    "shelf": {
+      "urdu": "الماری",
+      "transliteration": "almaari"
+    },
+    "pillow": {
+      "urdu": "تکیہ",
+      "transliteration": "takiya"
+    },
+    "towel": {
+      "urdu": "تولیہ",
+      "transliteration": "tauliya"
+    },
+    "ladder": {
+      "urdu": "سیڑھی",
+      "transliteration": "seerhi"
+    },
+    "helmet": {
+      "urdu": "ہیلمٹ",
+      "transliteration": "helmet"
+    },
+    "calculator": {
+      "urdu": "کیلکولیٹر",
+      "transliteration": "calculator"
+    },
+    "ID card": {
+      "urdu": "شناختی کارڈ",
+      "transliteration": "shanakhti card"
+    },
+    "pen": {
+      "urdu": "قلم یا پنسل",
+      "transliteration": "qalam ya pencil"
+    },
+    "eraser": {
+      "urdu": "ربڑ",
+      "transliteration": "rabar"
+    },
+    "sharpener": {
+      "urdu": "شاپنر",
+      "transliteration": "sharpener"
+    },
+    "ruler": {
+      "urdu": "فٹا",
+      "transliteration": "futta"
+    },
+    "plate": {
+      "urdu": "پلیٹ",
+      "transliteration": "plate"
+    },
+    "phone charger": {
+      "urdu": "موبائل چارجر",
+      "transliteration": "mobile charger"
+    },
+    "medicine": {
+      "urdu": "دوائی",
+      "transliteration": "dawai"
+    },
+    "pot": {
+      "urdu": "پتیلا",
+      "transliteration": "patila"
+    }
+  },
+  "sizes_m": {
+    "person": 1.65,
+    "bicycle": 1.7,
+    "car": 4.3,
+    "motorcycle": 2.0,
+    "airplane": 30.0,
+    "bus": 11.0,
+    "train": 20.0,
+    "truck": 8.0,
+    "boat": 5.0,
+    "traffic light": 1.0,
+    "fire hydrant": 0.8,
+    "stop sign": 0.75,
+    "parking meter": 1.4,
+    "bench": 1.5,
+    "bird": 0.25,
+    "cat": 0.45,
+    "dog": 0.7,
+    "horse": 2.0,
+    "sheep": 1.2,
+    "cow": 2.0,
+    "elephant": 3.5,
+    "backpack": 0.45,
+    "umbrella": 1.0,
+    "handbag": 0.35,
+    "tie": 0.5,
+    "suitcase": 0.65,
+    "sports ball": 0.22,
+    "kite": 1.0,
+    "baseball bat": 0.85,
+    "skateboard": 0.8,
+    "tennis racket": 0.68,
+    "bottle": 0.25,
+    "wine glass": 0.2,
+    "cup": 0.1,
+    "fork": 0.19,
+    "knife": 0.22,
+    "spoon": 0.17,
+    "bowl": 0.15,
+    "banana": 0.2,
+    "apple": 0.08,
+    "sandwich": 0.12,
+    "orange": 0.08,
+    "carrot": 0.18,
+    "pizza": 0.3,
+    "cake": 0.25,
+    "chair": 0.9,
+    "couch": 2.0,
+    "potted plant": 0.6,
+    "bed": 2.0,
+    "dining table": 1.5,
+    "toilet": 0.7,
+    "tv": 1.0,
+    "laptop": 0.35,
+    "mouse": 0.11,
+    "remote": 0.18,
+    "keyboard": 0.45,
+    "cell phone": 0.15,
+    "microwave": 0.5,
+    "oven": 0.6,
+    "toaster": 0.3,
+    "sink": 0.6,
+    "refrigerator": 1.7,
+    "book": 0.24,
+    "clock": 0.3,
+    "vase": 0.3,
+    "scissors": 0.2,
+    "teddy bear": 0.35,
+    "hair drier": 0.25,
+    "toothbrush": 0.19,
+    "door": 2.0,
+    "stairs": 3.0,
+    "window": 1.2,
+    "fan": 1.2,
+    "tap": 0.2,
+    "gas stove": 0.6,
+    "mirror": 0.6,
+    "switch": 0.12,
+    "trash bin": 0.6,
+    "bucket": 0.35,
+    "rickshaw": 2.6,
+    "shoe": 0.28,
+    "slippers": 0.26,
+    "glasses": 0.14,
+    "lamp": 0.5,
+    "street light": 6.0,
+    "traffic cone": 0.7,
+    "wheelchair": 1.0,
+    "air conditioner": 0.9,
+    "washing machine": 0.85,
+    "kettle": 0.25,
+    "broom": 1.0,
+    "key": 0.07,
+    "wallet": 0.11,
+    "shelf": 1.8,
+    "pillow": 0.6,
+    "towel": 0.7,
+    "ladder": 2.0,
+    "helmet": 0.3,
+    "calculator": 0.15,
+    "ID card": 0.085,
+    "pen": 0.14,
+    "eraser": 0.05,
+    "sharpener": 0.03,
+    "ruler": 0.3,
+    "plate": 0.25,
+    "phone charger": 0.08,
+    "medicine": 0.1,
+    "pot": 0.25
+  },
+  "vertical_fov_deg": 60,
+  "size_note": "Typical largest dimension per class, for rough distance bands only, not calibrated. D-064."
+}

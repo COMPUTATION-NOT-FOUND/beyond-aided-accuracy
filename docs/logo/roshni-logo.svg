@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254" width="1254" height="1254">
+  <title>Roshni</title>
+  <rect width="1254" height="1254" rx="230" fill="#0B1424"/>
+  <g fill="none" stroke="#FFC21F" stroke-width="29" stroke-linecap="round">
+    <path d="M467,305 Q627,195 787,305"/>
+    <path d="M527,372 Q627,294 727,372"/>
+  </g>
+  <g fill="#F5F6F8">
+    <path d="M465,460 Q360,510 305,593 Q360,680 465,730 Q400,660 412,593 Q410,525 465,460 Z"/>
+    <path d="M789,460 Q894,510 949,593 Q894,680 789,730 Q854,660 842,593 Q844,525 789,460 Z"/>
+  </g>
+  <path fill="#FFC21F" fill-rule="evenodd" d="M469,593 a158,158 0 1,0 316,0 a158,158 0 1,0 -316,0 z M544,593 a83,83 0 1,0 166,0 a83,83 0 1,0 -166,0 z"/>
+  <circle cx="627" cy="593" r="83" fill="#F5F6F8"/>
+  <text x="627" y="980" text-anchor="middle" fill="#F5F6F8" font-family="Nunito, 'Varela Round', 'Segoe UI', Arial, sans-serif" font-weight="800" font-size="200">Roshni</text>
+</svg>
