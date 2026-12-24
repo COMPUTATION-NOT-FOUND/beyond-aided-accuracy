@@ -4,7 +4,7 @@ Roshni is an offline Android app for blind and low vision Urdu speakers in Pakis
 
 This repository is the artifact for the paper:
 
-> **Beyond Aided Accuracy: Decoupling Independence and Perception in an Offline Urdu Assistive Vision Pilot**
+> **Beyond Aided Accuracy: Decoupling Independence and Perception in an Offline Assistive Vision Pilot**
 > Muhammad Hamza Arif, Muhammad Usman and Sagar Lekhraj, IBA Karachi, 2026.
 
 ## What it does
@@ -113,7 +113,7 @@ If you own a dataset listed here and want something changed, please open an issu
 
 ```bibtex
 @inproceedings{arif2026roshni,
-  title     = {Beyond Aided Accuracy: Decoupling Independence and Perception in an Offline Urdu Assistive Vision Pilot},
+  title     = {Beyond Aided Accuracy: Decoupling Independence and Perception in an Offline Assistive Vision Pilot},
   author    = {Arif, Muhammad Hamza and Usman, Muhammad and Lekhraj, Sagar},
   year      = {2026}
 }
